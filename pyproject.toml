@@ -9,9 +9,8 @@ description = "A demo app for the cmdOptions command-line menu library"
 readme = "README.md"
 license = {text = "MIT"}
 requires-python = ">=3.8"
-# Pinned to GitHub: PyPI still serves 0.0.5, which has a different API.
 dependencies = [
-  "cmdOptions @ git+https://github.com/EricWoll/Command-Line-Options@7fd348a2d365a9ede6479693dcff7d689e8ba9ff",
+  "cmdOptions>=1.0",
 ]
 
 [project.optional-dependencies]
@@ -19,9 +18,6 @@ test = ["pytest"]
 
 [project.scripts]
 cmdoptions-example = "cmdoptions_example.__main__:main"
-
-[tool.hatch.metadata]
-allow-direct-references = true
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
