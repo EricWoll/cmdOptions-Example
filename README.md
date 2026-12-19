@@ -5,7 +5,7 @@ a library for keyboard-driven command-line menus in pure Python.
 
 ## Run it
 
-You need Python 3.8+, Git and an interactive terminal (some IDE consoles do not count).
+You need Python 3.8+ and an interactive terminal (some IDE consoles do not count).
 
 ```bash
 git clone https://github.com/EricWoll/cmdOptions-Example.git
@@ -15,9 +15,6 @@ source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -e .
 python -m cmdoptions_example     # or: cmdoptions-example
 ```
-
-> The library is installed from a pinned GitHub commit. `pip install cmdOptions`
-> currently gets 0.0.5 from PyPI, which has a different API and will not run this demo.
 
 ## Keys
 
